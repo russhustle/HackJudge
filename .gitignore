@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.hackjudge/
+.env
+.streamlit/secrets.toml
+*.pyc
+
+.agents/

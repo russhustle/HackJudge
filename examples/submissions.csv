@@ -1,0 +1,4 @@
+repo_url,project_name,description,demo_evidence
+https://github.com/aws-samples/streamlit-examples-for-bedrock,Streamlit Examples for Bedrock,Sample Streamlit apps using Bedrock,
+https://github.com/aws-samples/amazon-bedrock-kendra-lex-chatbot,Document Q&A,Reference chatbot using Bedrock and enterprise search,
+https://github.com/aws-samples/sample-chatbot-for-bedrock-knowledge-base-and-multimodal-llms,Multimodal Knowledge Base Chat,Streamlit reference app for knowledge-base conversations,

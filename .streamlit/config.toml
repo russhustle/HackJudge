@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#225343"
+backgroundColor = "#F8F9F5"
+secondaryBackgroundColor = "#EEF1EB"
+textColor = "#1B3028"
+font = "sans serif"
+baseRadius = "8px"
+borderColor = "#D8E0D6"
+dataframeBorderColor = "#D8E0D6"
+dataframeHeaderBackgroundColor = "#EDF1EA"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#EDF1EA"
+secondaryBackgroundColor = "#F8FAF6"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 1

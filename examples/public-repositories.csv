@@ -1,0 +1,25 @@
+repo_url,project_name,description
+https://github.com/aws-samples/amazon-bedrock-audio-summarizer,Bedrock Audio Summarizer,Sample workflow for summarizing audio with Amazon Bedrock.
+https://github.com/aws-samples/amazon-bedrock-flows-samples,Bedrock Flows,Examples for composing workflows with Amazon Bedrock Flows.
+https://github.com/aws-samples/amazon-bedrock-kendra-lex-chatbot,Bedrock Kendra and Lex Chatbot,Reference chatbot that combines Amazon Bedrock with enterprise search.
+https://github.com/aws-samples/amazon-bedrock-prompting,Bedrock Prompting,Examples of prompting patterns for Amazon Bedrock.
+https://github.com/aws-samples/amazon-bedrock-rag,Bedrock RAG,Retrieval-augmented generation examples for Amazon Bedrock.
+https://github.com/aws-samples/amazon-bedrock-rag-workshop,Bedrock RAG Workshop,Workshop for building retrieval-augmented generation applications.
+https://github.com/aws-samples/amazon-bedrock-serverless-prompt-chaining,Serverless Prompt Chaining,Sample for chaining prompts with Amazon Bedrock and serverless services.
+https://github.com/aws-samples/amazon-bedrock-slack-gateway,Bedrock Slack Gateway,Example gateway for using Amazon Bedrock from Slack.
+https://github.com/aws-samples/amazon-bedrock-voice-conversation,Bedrock Voice Conversation,Reference project for voice conversations with Amazon Bedrock.
+https://github.com/aws-samples/bedrock-claude-codecoach,Claude CodeCoach,Sample code coaching application using Claude on Amazon Bedrock.
+https://github.com/aws-samples/langgraph-agents-with-amazon-bedrock,LangGraph Agents,Examples of building LangGraph agents with Amazon Bedrock.
+https://github.com/aws-samples/multi-tenant-chatbot-using-rag-with-amazon-bedrock,Multi-tenant RAG Chatbot,Reference chatbot for multiple tenants using Amazon Bedrock.
+https://github.com/aws-samples/query-structured-data-with-amazon-bedrock,Structured Data Queries,Example for querying structured data with Amazon Bedrock.
+https://github.com/aws-samples/rag-with-amazon-bedrock-and-pgvector,Bedrock and pgvector,Retrieval-augmented generation using Amazon Bedrock and pgvector.
+https://github.com/aws-samples/sample-amazon-bedrock-agentcore-fullstack-webapp,AgentCore Web App,Full-stack web application sample for Amazon Bedrock AgentCore.
+https://github.com/aws-samples/sample-amazon-bedrock-agentcore-onboarding,AgentCore Onboarding,Samples for getting started with Amazon Bedrock AgentCore.
+https://github.com/aws-samples/sample-bedrock-agentcore-with-strands-and-nova,AgentCore with Strands and Nova,Example agent built with Strands and Amazon Nova.
+https://github.com/aws-samples/serverless-data-analytics,Serverless Data Analytics,Reference project for serverless data analytics on AWS.
+https://github.com/aws-samples/serverless-dotnet-demo,Serverless .NET,Sample .NET application for AWS serverless services.
+https://github.com/aws-samples/serverless-go-demo,Serverless Go,Sample Go application for AWS serverless services.
+https://github.com/aws-samples/serverless-pdf-chat,Serverless PDF Chat,Serverless sample for asking questions about PDF documents.
+https://github.com/aws-samples/serverless-rust-demo,Serverless Rust,Sample Rust application for AWS serverless services.
+https://github.com/aws-samples/serverless-tasks-webapp,Serverless Tasks Web App,Serverless reference application for managing tasks.
+https://github.com/aws-samples/serverless-typescript-demo,Serverless TypeScript,Sample TypeScript application for AWS serverless services.

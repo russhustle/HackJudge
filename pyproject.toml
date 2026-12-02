@@ -1,0 +1,13 @@
+[project]
+name = "hackjudge-ai"
+version = "0.1.0"
+description = "Evidence-based first-round hackathon reviews"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.44.17,<2",
+    "filelock>=3.16,<4",
+    "pandas>=2.2,<4",
+    "pydantic>=2.10,<3",
+    "streamlit>=1.67,<2",
+]
